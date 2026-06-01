@@ -1,0 +1,10 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.DS_Store
+*.log
+results.csv
